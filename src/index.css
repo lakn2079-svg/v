@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #163A5F;
+  --color-navy-dark: #0F2B47;
+  --color-royal: #2563EB;
+  --color-royal-dark: #1D4ED8;
+  --color-ice: #EAF3FA;
+  --color-gold: #F4C542;
+  --color-gold-dark: #D9A720;
+  --color-canvas: #F5F7FA;
+  --color-success: #22A06B;
+  --color-danger: #E74C3C;
+
+  --font-sans: "Poppins", "Khmer OS Siemreap", "Siemreap", "Noto Sans Khmer", sans-serif;
+  --font-khmer: "Khmer OS Siemreap", "Siemreap", "Noto Sans Khmer", "Poppins", sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #F5F7FA;
+    color: #163A5F;
+    font-family: "Poppins", "Khmer OS Siemreap", "Siemreap", "Noto Sans Khmer", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html[lang="km"],
+  html[lang="km"] body {
+    font-family: "Khmer OS Siemreap", "Siemreap", "Noto Sans Khmer", "Poppins", sans-serif;
+    line-height: 1.65;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+  }
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+}
